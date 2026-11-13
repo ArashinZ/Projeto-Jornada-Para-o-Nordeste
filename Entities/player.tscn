@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://b1xylv2bvotq4"]
+
+[ext_resource type="Script" uid="uid://ktkx65xl4sum" path="res://Scripts/Player.gd" id="1_tcnsb"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_fbv6v"]
+
+[node name="player" type="CharacterBody2D" unique_id=210713729]
+script = ExtResource("1_tcnsb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1192619044]
+shape = SubResource("CapsuleShape2D_fbv6v")

@@ -1,0 +1,7 @@
+# Godot 4+ specific ignores
+# Godot
+.godot/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
