@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://bga3ofbdmiudc"]
+
+[ext_resource type="Script" uid="uid://bi5eark2dk0b8" path="res://Scripts/hud.gd" id="1_sq306"]
+[ext_resource type="Texture2D" uid="uid://d2yfwg1y0nxa1" path="res://UI/coracao cheio.png" id="2_yp8c5"]
+[ext_resource type="Texture2D" uid="uid://bc77rlc4w1dtw" path="res://UI/coracao vazio.png" id="3_0s7ow"]
+
+[node name="HUD" type="CanvasLayer" unique_id=2052223172]
+layer = 0
+scale = Vector2(0.25, 0.25)
+transform = Transform2D(0.25, 0, 0, 0.25, 0, 0)
+script = ExtResource("1_sq306")
+textura_cheio = ExtResource("2_yp8c5")
+textura_vazio = ExtResource("3_0s7ow")
+
+[node name="Vidas" type="HBoxContainer" parent="." unique_id=1282650898]
+offset_left = 46.666664
+offset_top = 20.0
+offset_right = 47.666664
+offset_bottom = 119.0
+theme_override_constants/separation = 12
+
+[node name="Label" type="Label" parent="Vidas" unique_id=1750346270]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+
+[node name="LabelPontos" type="Label" parent="." unique_id=517871189]
+offset_left = 8.0
+offset_top = 128.0
+offset_right = 71.0
+offset_bottom = 164.0

@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://di3kh7gdskv7l"]
+
+[ext_resource type="Script" uid="uid://bkwx4vyf3p22d" path="res://UI/game_over.gd" id="1_jawqf"]
+
+[node name="GameOver" type="CanvasLayer" unique_id=1880278465]
+process_mode = 2
+script = ExtResource("1_jawqf")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=222489903]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.3328807, 0.33288068, 0.33288068, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ColorRect" unique_id=227446719]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -101.0
+offset_top = -63.0
+offset_right = 101.0
+offset_bottom = 63.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="ColorRect/VBoxContainer" unique_id=1793658460]
+layout_mode = 2
+text = "Game Over"
+
+[node name="LabelPontosFinal" type="Label" parent="ColorRect/VBoxContainer" unique_id=2112733597]
+layout_mode = 2
+text = "Total de pontos:"
+
+[node name="BotaoReiniciar" type="Button" parent="ColorRect/VBoxContainer" unique_id=535987390]
+layout_mode = 2
+text = "Tentar de novo"
+
+[node name="BotaoSair" type="Button" parent="ColorRect/VBoxContainer" unique_id=1730162372]
+layout_mode = 2
+text = "Sair"

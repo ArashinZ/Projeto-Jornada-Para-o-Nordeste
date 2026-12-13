@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://bjlk55mfa3m4k"]
+
+[ext_resource type="Script" uid="uid://cj5hfweqgn1va" path="res://Entities/moeda.gd" id="1_knwmp"]
+[ext_resource type="Texture2D" uid="uid://dpwoccbnmbejx" path="res://Sprites/mapa/Banana.png" id="2_kcsu8"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_fbv6v"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ufr2p"]
+atlas = ExtResource("2_kcsu8")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_fbv6v"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ufr2p")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="moeda" type="Area2D" unique_id=966635655]
+script = ExtResource("1_knwmp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1853891713]
+shape = SubResource("CircleShape2D_fbv6v")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1838453875]
+sprite_frames = SubResource("SpriteFrames_fbv6v")

@@ -11,15 +11,21 @@ config_version=5
 [application]
 
 config/name="Jornada Para O Nordeste"
+run/main_scene="uid://cdx3avbymphti"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
+
+[autoload]
+
+Global="*uid://bx2isdopwoqqa"
 
 [display]
 
 window/size/viewport_width=640
-window/size/viewport_height=360
+window/size/viewport_height=320
+window/size/mode=2
 window/stretch/mode="canvas_items"
-window/stretch/aspect="expand"
+window/snap/snap_2d_vertices_to_pixel=false
 
 [physics]
 
@@ -28,3 +34,5 @@ window/stretch/aspect="expand"
 [rendering]
 
 rendering_device/driver.windows="d3d12"
+2d/snap/snap_2d_transforms_to_pixel=true
+2d/snap/snap_2d_vertices_to_pixel=true

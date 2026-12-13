@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://c7l6mk54bwgvu"]
+
+[sub_resource type="GDScript" id="GDScript_xo41v"]
+script/source = "extends CanvasLayer
+
+@onready var label_pontos: Label = $ColorRect/VBoxContainer/LabelPontosFinal
+
+func _ready() -> void:
+	visible = false
+	$ColorRect/VBoxContainer/BotaoReiniciar.pressed.connect(_on_reiniciar)
+	$ColorRect/VBoxContainer/BotaoSair.pressed.connect(_on_sair)
+
+func mostrar() -> void:
+	print(\"vitoria chamada\")
+	label_pontos.text = \"Pontuação: %d\" % Global.pontos
+	visible = true
+	get_tree().paused = true
+
+func _on_reiniciar() -> void:
+	Global.pontos = 0
+	get_tree().paused = false
+	get_tree().reload_current_scene()
+
+func _on_sair() -> void:
+	get_tree().quit()
+"
+
+[node name="Vitoria" type="CanvasLayer" unique_id=1880278465]
+process_mode = 2
+script = SubResource("GDScript_xo41v")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=222489903]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.3328807, 0.33288068, 0.33288068, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ColorRect" unique_id=227446719]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -101.0
+offset_top = -63.0
+offset_right = 101.0
+offset_bottom = 63.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="ColorRect/VBoxContainer" unique_id=1793658460]
+layout_mode = 2
+text = "Fase concluida!"
+
+[node name="LabelPontosFinal" type="Label" parent="ColorRect/VBoxContainer" unique_id=2112733597]
+layout_mode = 2
+text = "Total de pontos:"
+
+[node name="BotaoReiniciar" type="Button" parent="ColorRect/VBoxContainer" unique_id=535987390]
+visible = false
+layout_mode = 2
+text = "Tentar de novo"
+
+[node name="BotaoSair" type="Button" parent="ColorRect/VBoxContainer" unique_id=1730162372]
+layout_mode = 2
+text = "Sair"
